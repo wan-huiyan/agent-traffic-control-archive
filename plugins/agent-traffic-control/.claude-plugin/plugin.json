@@ -1,0 +1,18 @@
+{
+  "name": "agent-traffic-control",
+  "description": "Squash/merge mechanics for parallel-PR workflows \u2014 the gotchas that bite when multiple PRs converge on the same branch (auto-close limits, stranded follow-up commits, stacked-PR cascades, post-squash sync).",
+  "version": "1.0.0",
+  "author": {
+    "name": "wan-huiyan"
+  },
+  "repository": "https://github.com/wan-huiyan/agent-traffic-control",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "claude-code-skill",
+    "git",
+    "github",
+    "squash-merge",
+    "pr-workflow"
+  ]
+}

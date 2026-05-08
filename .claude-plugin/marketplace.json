@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "wan-huiyan-agent-traffic-control",
+  "description": "Squash/merge mechanics for parallel-PR workflows \u2014 the gotchas that bite when multiple PRs converge on the same branch (auto-close limits, stranded follow-up commits, stacked-PR cascades, post-squash sync).",
+  "owner": {
+    "name": "wan-huiyan"
+  },
+  "plugins": [
+    {
+      "name": "agent-traffic-control",
+      "source": "./plugins/agent-traffic-control",
+      "description": "Squash/merge mechanics for parallel-PR workflows \u2014 the gotchas that bite when multiple PRs converge on the same branch (auto-close limits, stranded follow-up commits, stacked-PR cascades, post-squash sync).",
+      "version": "1.0.0"
+    }
+  ]
+}
